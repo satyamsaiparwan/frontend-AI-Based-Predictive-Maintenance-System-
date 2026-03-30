@@ -4,10 +4,7 @@
  */
 
 // ===================== CONFIG =====================
-// ⚠️ IMPORTANT: Replace the URL below with your deployed Render backend URL.
-// Example: 'https://your-app-name.onrender.com'
-// Do NOT include a trailing slash.
-const API_BASE = 'https://your-backend-url.onrender.com';
+// API_BASE is loaded from config.js (included before this script in index.html)
 const REFRESH_INTERVAL = 3000;  // 3 seconds
 
 // ===================== STATE =====================
